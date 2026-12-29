@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Yibo Chen</title>
+    <link>https://yibochen.me/</link>
+    <description>New projects, experiments and hobbies by Yibo Chen.</description>
+    <language>en</language>
+    <item>
+      <title>My mysterious AI Friend!</title>
+      <link>https://yibochen.me/projects1/my-mysterious-ai-friend/</link>
+      <guid isPermaLink="false">yibochen.me/projects1/my-mysterious-ai-friend/</guid>
+      <pubDate>Wed, 26 Jul 2023 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Yoda becomes 3D from one single image!</title>
+      <link>https://yibochen.me/projects1/yoda-becomes-3d-from-one-single-image/</link>
+      <guid isPermaLink="false">yibochen.me/projects1/yoda-becomes-3d-from-one-single-image/</guid>
+      <pubDate>Tue, 18 Jul 2023 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Zipper Slipper</title>
+      <link>https://yibochen.me/hobbies/zipper-slipper/</link>
+      <guid isPermaLink="false">yibochen.me/hobbies/zipper-slipper/</guid>
+      <pubDate>Wed, 06 Apr 2022 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>1/10th drifting RC car</title>
+      <link>https://yibochen.me/hobbies/drifting/</link>
+      <guid isPermaLink="false">yibochen.me/hobbies/drifting/</guid>
+      <pubDate>Sun, 30 Jan 2022 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Drunk auto car roaring!</title>
+      <link>https://yibochen.me/projects1/autocar/</link>
+      <guid isPermaLink="false">yibochen.me/projects1/autocar/</guid>
+      <pubDate>Thu, 09 Dec 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Archery</title>
+      <link>https://yibochen.me/hobbies/archery/</link>
+      <guid isPermaLink="false">yibochen.me/hobbies/archery/</guid>
+      <pubDate>Thu, 05 Aug 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DIY a board game</title>
+      <link>https://yibochen.me/hobbies/nobody-board-game/</link>
+      <guid isPermaLink="false">yibochen.me/hobbies/nobody-board-game/</guid>
+      <pubDate>Wed, 30 Jun 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>My Yoda</title>
+      <link>https://yibochen.me/hobbies/little-yoda/</link>
+      <guid isPermaLink="false">yibochen.me/hobbies/little-yoda/</guid>
+      <pubDate>Fri, 01 Jan 2021 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DIY computer</title>
+      <link>https://yibochen.me/hobbies/diy-computer/</link>
+      <guid isPermaLink="false">yibochen.me/hobbies/diy-computer/</guid>
+      <pubDate>Tue, 13 Oct 2020 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CrazyFlie flying!</title>
+      <link>https://yibochen.me/projects1/new-hope-in-old-appalachia-lly88-ty79c/</link>
+      <guid isPermaLink="false">yibochen.me/projects1/new-hope-in-old-appalachia-lly88-ty79c/</guid>
+      <pubDate>Mon, 27 Feb 2017 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
